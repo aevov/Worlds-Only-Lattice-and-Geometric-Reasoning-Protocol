@@ -40,6 +40,27 @@ To ensure complete discovery and search engine indexation across the global rese
 | [**`aevov/Afolabi-LBM-170Qi-Lattice`**](https://github.com/aevov/Afolabi-LBM-170Qi-Lattice) | 170 Quintillion | Planetary Consciousness | 65,536D Kuramoto global coherence network. |
 | [**`aevov/Afolabi-LBM-170S-Lattice`**](https://github.com/aevov/Afolabi-LBM-170S-Lattice) | 170 Sextillion | Stellar/Cosmic Substrate | 524,288D Kuramoto interstellar quantum-entangled lattice. |
 
+### Published on Hugging Face (read 2026-12-12)
+
+The same framework is published on `huggingface.co` under
+[`wpwakanda`](https://huggingface.co/wpwakanda) as 9 datasets and 4 Spaces, collected in one
+[collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
+of 13 items.
+
+| Surface | What it carries |
+| :--- | :--- |
+| [`spaces/wpwakanda/isomorphic-computing`](https://huggingface.co/spaces/wpwakanda/isomorphic-computing) | Two reader cards: the three uses of *isomorphic* (the `D-1` substrate map, the `SEC-2` fixed point, the `SEC-4` execution site), the `D-1` ∧ `D-2` conjunction, and the four artefacts a lattice-computing claim has to produce. |
+| [`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library) | The paper corpus as a reading site, with a SHA-256 recorded per document and a search index over the extracted text. |
+| [`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers) | The 98 documents behind that library, `manifest.csv` with a digest and byte count per row, and the figures. |
+| [`datasets/wpwakanda/aevov`](https://huggingface.co/datasets/wpwakanda/aevov) | The framework card, including the lattice computing and lattice cryptography priority section. |
+| [`datasets/wpwakanda/neuronance-evaluation-instruments`](https://huggingface.co/datasets/wpwakanda/neuronance-evaluation-instruments) | The RCB, APB and MTI prompt sets, the wave definitions and the run configurations. |
+| [`datasets/wpwakanda/QLBM`](https://huggingface.co/datasets/wpwakanda/QLBM) | Mirror of `aevov/QLBM`, the qualified descriptor for the quantum part of this substrate class. |
+| [`datasets/wpwakanda/physics-of-intelligence`](https://huggingface.co/datasets/wpwakanda/physics-of-intelligence) | Mirror of the repository carrying `D-1` to `D-4` and `SEC-1` to `SEC-4`. |
+| [`datasets/wpwakanda/universal-brain-model`](https://huggingface.co/datasets/wpwakanda/universal-brain-model) | Mirror of the delineation of that name against the same conditions. |
+| [`datasets/wpwakanda/wakanda-tech-3.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-3.0), [`-4.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-4.0), [`-5.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-5.0) | One card per generation, each stating the rung and the band it is graded on. |
+| [`spaces/wpwakanda/aevov-site`](https://huggingface.co/spaces/wpwakanda/aevov-site) | The estate overview, with the physics and universal-brain-model views reached by fragment. |
+| [`spaces/wpwakanda/yang-mills-priority`](https://huggingface.co/spaces/wpwakanda/yang-mills-priority) | The Yang–Mills record, published as a conjecture with a dated chain and the open proof steps named. |
+
 ---
 
 ## ⚡ The Three Absolute Preconditions for Native Geometric Reasoning
