@@ -43,13 +43,18 @@ To ensure complete discovery and search engine indexation across the global rese
 ### Published on Hugging Face (read 2026-12-12)
 
 The same framework is published on `huggingface.co` under
-[`wpwakanda`](https://huggingface.co/wpwakanda) as 9 datasets and 4 Spaces, collected in one
+[`wpwakanda`](https://huggingface.co/wpwakanda) as 10 datasets and 7 Spaces, collected in one
 [collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-of 13 items.
+of 16 items. Counts are read from `api.huggingface.co` with the account token
+(`/api/datasets?author=wpwakanda`, `/api/spaces?author=wpwakanda`, and the collection endpoint) at
+2026-12-12T06:40Z. This section previously stated 9 datasets, 4 Spaces and a 13-item collection; the
+difference is the philosophy pair and the lattice-cryptography Space added since that read.
 
 | Surface | What it carries |
 | :--- | :--- |
+| [`spaces/wpwakanda/philosophy-of-intelligence`](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence), [`datasets/wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers) | The seven position papers as pages and as a dataset mirror, with the attribution record naming Ifá cosmology as the root and the prior-art census. |
 | [`spaces/wpwakanda/isomorphic-computing`](https://huggingface.co/spaces/wpwakanda/isomorphic-computing) | Two reader cards: the three uses of *isomorphic* (the `D-1` substrate map, the `SEC-2` fixed point, the `SEC-4` execution site), the `D-1` ∧ `D-2` conjunction, and the four artefacts a lattice-computing claim has to produce. |
+| [`spaces/wpwakanda/lattice-cryptography`](https://huggingface.co/spaces/wpwakanda/lattice-cryptography) | The lattice-computing and lattice-cryptography record: the substrate-isomorphism and own-coherence criteria a claim of that kind has to satisfy, with the dated chain. |
 | [`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library) | The paper corpus as a reading site, with a SHA-256 recorded per document and a search index over the extracted text. |
 | [`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers) | The 98 documents behind that library, `manifest.csv` with a digest and byte count per row, and the figures. |
 | [`datasets/wpwakanda/aevov`](https://huggingface.co/datasets/wpwakanda/aevov) | The framework card, including the lattice computing and lattice cryptography priority section. |
