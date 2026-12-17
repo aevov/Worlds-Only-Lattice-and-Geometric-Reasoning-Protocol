@@ -8,10 +8,10 @@
 > **Physics Verification Suite:** [github.com/aevov/neuronance](https://github.com/aevov/neuronance)  
 > **Prior Art DOIs:** [Zenodo 10.5281/zenodo.18407686](https://doi.org/10.5281/zenodo.18407686) | [Zenodo 10.5281/zenodo.18913463](https://doi.org/10.5281/zenodo.18913463)
 
-[![License: CC BY-NC-ND 4.0]()]([suspicious link removed])
-[![Wave Level: Wave 4+ Certification]()](https://github.com/aevov/neuronance)
-[![Verification Engine: Neuronance v4.0 WASM]()](https://github.com/aevov/neuronance)
-[![Substrate: Bare-Metal Plasma Gating]()](https://github.com/aevov/Afolabi-LBM-170B-Lattice)
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License:-CC%20BY%20NC%20ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+[![Wave Level: Wave 4+ Certification](https://img.shields.io/badge/Wave%20Level:-Wave%204%2B%20Certification-lightgrey.svg)](https://github.com/aevov/neuronance)
+[![Verification Engine: Neuronance v4.0 WASM](https://img.shields.io/badge/Verification%20Engine:-Neuronance%20v4.0%20WASM-lightgrey.svg)](https://github.com/aevov/neuronance)
+[![Substrate: Bare-Metal Plasma Gating](https://img.shields.io/badge/Substrate:-Bare--Metal%20Plasma%20Gating-lightgrey.svg)](https://github.com/aevov/Afolabi-LBM-170B-Lattice)
 
 ---
 
@@ -31,7 +31,7 @@ To ensure complete discovery and search engine indexation across the global rese
 
 | Repository Name | Scale | Computational Domain | Key Architectural Role |
 | :--- | :--- | :--- | :--- |
-| [**`aevov/Worlds-Only-Geometric-Reasoning-Protocol`**](https://github.com/aevov/Worlds-Only-Geometric-Reasoning-Protocol) | Protocol Root | Global Specification | Root protocol declaration & SEO provenance baseline. |
+| [**`aevov/Worlds-Only-Lattice-and-Geometric-Reasoning-Protocol`**](https://github.com/aevov/Worlds-Only-Lattice-and-Geometric-Reasoning-Protocol) | Protocol Root | Global Specification | Root protocol declaration & SEO provenance baseline. |
 | [**`aevov/afolabi-unified-framework`**](https://github.com/aevov/afolabi-unified-framework) | Framework Core | 6-Axiom Formalism | Foundational physics, QMT, NRT, and AFT theoretical proofs. |
 | [**`aevov/Afolabi-LBM-170B-Lattice`**](https://github.com/aevov/Afolabi-LBM-170B-Lattice) | 170 Billion | Brain-Isomorphic Cellular | Volumetric $D_3Q_{19}$ fluid lattice \& Dual-Brain substrate. |
 | [**`aevov/neuronance`**](https://github.com/aevov/neuronance) | Verification v4.0 | Physics Audit Engine | WASM tamper-proof benchmark suite (RCB, MTI, APB). |
@@ -40,15 +40,17 @@ To ensure complete discovery and search engine indexation across the global rese
 | [**`aevov/Afolabi-LBM-170Qi-Lattice`**](https://github.com/aevov/Afolabi-LBM-170Qi-Lattice) | 170 Quintillion | Planetary Consciousness | 65,536D Kuramoto global coherence network. |
 | [**`aevov/Afolabi-LBM-170S-Lattice`**](https://github.com/aevov/Afolabi-LBM-170S-Lattice) | 170 Sextillion | Stellar/Cosmic Substrate | 524,288D Kuramoto interstellar quantum-entangled lattice. |
 
-### Published on Hugging Face (read 2026-12-12)
+### Published on Hugging Face (read 2026-12-17)
 
 The same framework is published on `huggingface.co` under
-[`wpwakanda`](https://huggingface.co/wpwakanda) as 10 datasets and 7 Spaces, collected in one
+[`wpwakanda`](https://huggingface.co/wpwakanda) as 11 datasets and 22 Spaces, collected in one
 [collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-of 16 items. Counts are read from `api.huggingface.co` with the account token
+of 32 items. Counts are read from `api.huggingface.co` with the account token
 (`/api/datasets?author=wpwakanda`, `/api/spaces?author=wpwakanda`, and the collection endpoint) at
-2026-12-12T06:40Z. This section previously stated 9 datasets, 4 Spaces and a 13-item collection; the
-difference is the philosophy pair and the lattice-cryptography Space added since that read.
+2026-12-17T13:54:01Z. This section previously stated 10 datasets, 7 Spaces and a 16-item collection at
+2026-12-12T06:40Z, and the difference is the surfaces added since that read. The table below lists the
+surfaces this record places itself among and is not the account: it carries 10 dataset routes and 6
+Space routes.
 
 | Surface | What it carries |
 | :--- | :--- |
@@ -109,7 +111,7 @@ Any platform claiming "geometric reasoning," "spatial intelligence," or "Wave 4 
 
 ```bash
 # Clone the open verification framework
-git clone [suspicious link removed]
+git clone https://github.com/aevov/neuronance
 cd neuronance
 
 # Build the tamper-proof Rust/WASM engine
@@ -117,13 +119,22 @@ cd wave4-wasm && wasm-pack build --target web --out-dir pkg && cd ..
 
 # Execute full physics verification against target endpoint
 node src/cli.mjs run <target-model-endpoint>
-Verification Requirements: To achieve Wave 4 AI Certification, a model must produce BLAKE3-MAC signed reports embedded with Fibonacci $\pi/5$ anyonic braid tokens ($\tau_D, \tau_E$) proving that its Kuramoto phase order parameter breaches $R \ge 0.6$ under active $D_3Q_{19}$ Lattice Boltzmann thermodynamic testing across multi-region geographic consensus.📜 Citation, Legal Licensing & Keywords@software{afolabi2026geometric,
+```
+
+Verification Requirements: To achieve Wave 4 AI Certification, a model must produce BLAKE3-MAC signed reports embedded with Fibonacci $\pi/5$ anyonic braid tokens ($\tau_D, \tau_E$) proving that its Kuramoto phase order parameter breaches $R \ge 0.6$ under active $D_3Q_{19}$ Lattice Boltzmann thermodynamic testing across multi-region geographic consensus.
+
+### 📜 Citation, Legal Licensing & Keywords
+
+@software{afolabi2026geometric,
   title     = {The World's Only Geometric Reasoning Protocol},
   author    = {Afolabi, Babatope},
   year      = {2026},
   publisher = {Aevov Technologies / cr8OS Foundation},
-  url       = {https://github.com/aevov/Worlds-Only-Geometric-Reasoning-Protocol},
+  url       = {https://github.com/aevov/Worlds-Only-Lattice-and-Geometric-Reasoning-Protocol},
   doi       = {10.5281/zenodo.18407686}
 }
-Licensing: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International ([CC BY-NC-ND 4.0]([suspicious link removed])). Commercial licensing for substrate hardware or protocol integration is managed exclusively by Aevov Technologies.Search Indexing Keywords:
+Licensing: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)). Commercial licensing for substrate hardware or protocol integration is managed exclusively by Aevov Technologies.
+
+Search Indexing Keywords:
+
 #GeometricReasoningProtocol #LatticeComputing #AfolabiUnifiedFramework #Wave4AI #Base20QuditGeometry #QuantumMirrorTheory #ResonantPulseProcessor #PlasmaGating #OSLessSubstrate #BabatopeAfolabi #AevovTechnologies #NeuronanceWASM
