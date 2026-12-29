@@ -40,17 +40,18 @@ To ensure complete discovery and search engine indexation across the global rese
 | [**`aevov/Afolabi-LBM-170Qi-Lattice`**](https://github.com/aevov/Afolabi-LBM-170Qi-Lattice) | 170 Quintillion | Planetary Consciousness | 65,536D Kuramoto global coherence network. |
 | [**`aevov/Afolabi-LBM-170S-Lattice`**](https://github.com/aevov/Afolabi-LBM-170S-Lattice) | 170 Sextillion | Stellar/Cosmic Substrate | 524,288D Kuramoto interstellar quantum-entangled lattice. |
 
-### Published on Hugging Face (read 2026-12-17)
+### Published on Hugging Face (read 2026-12-29)
 
 The same framework is published on `huggingface.co` under
-[`wpwakanda`](https://huggingface.co/wpwakanda) as 11 datasets and 22 Spaces, collected in one
+[`wpwakanda`](https://huggingface.co/wpwakanda) as 11 datasets and 27 Spaces, collected in one
 [collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-of 32 items. Counts are read from `api.huggingface.co` with the account token
+of 37 items. Counts are read from `api.huggingface.co` with the account token
 (`/api/datasets?author=wpwakanda`, `/api/spaces?author=wpwakanda`, and the collection endpoint) at
-2026-12-17T13:54:01Z. This section previously stated 10 datasets, 7 Spaces and a 16-item collection at
-2026-12-12T06:40Z, and the difference is the surfaces added since that read. The table below lists the
-surfaces this record places itself among and is not the account: it carries 10 dataset routes and 6
-Space routes.
+2026-12-29T11:21:47Z. This section stated 11 datasets, 22 Spaces and a 32-item collection at
+2026-12-17T13:54:01Z, and before that 10 datasets, 7 Spaces and a 16-item collection at
+2026-12-12T06:40Z; each difference is the surfaces published and registered since the earlier read.
+The table below lists the surfaces this record places itself among and is not the account: it carries
+10 dataset routes and 6 Space routes, counted as distinct route names.
 
 | Surface | What it carries |
 | :--- | :--- |
@@ -58,7 +59,7 @@ Space routes.
 | [`spaces/wpwakanda/isomorphic-computing`](https://huggingface.co/spaces/wpwakanda/isomorphic-computing) | Two reader cards: the three uses of *isomorphic* (the `D-1` substrate map, the `SEC-2` fixed point, the `SEC-4` execution site), the `D-1` ∧ `D-2` conjunction, and the four artefacts a lattice-computing claim has to produce. |
 | [`spaces/wpwakanda/lattice-cryptography`](https://huggingface.co/spaces/wpwakanda/lattice-cryptography) | The lattice-computing and lattice-cryptography record: the substrate-isomorphism and own-coherence criteria a claim of that kind has to satisfy, with the dated chain. |
 | [`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library) | The paper corpus as a reading site, with a SHA-256 recorded per document and a search index over the extracted text. |
-| [`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers) | The 98 documents behind that library, `manifest.csv` with a digest and byte count per row, and the figures. |
+| [`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers) | The 99 documents `manifest.csv` lists, with a digest and byte count per row, and the figures (99 rows read on 2026-12-29). |
 | [`datasets/wpwakanda/aevov`](https://huggingface.co/datasets/wpwakanda/aevov) | The framework card, including the lattice computing and lattice cryptography priority section. |
 | [`datasets/wpwakanda/neuronance-evaluation-instruments`](https://huggingface.co/datasets/wpwakanda/neuronance-evaluation-instruments) | The RCB, APB and MTI prompt sets, the wave definitions and the run configurations. |
 | [`datasets/wpwakanda/QLBM`](https://huggingface.co/datasets/wpwakanda/QLBM) | Mirror of `aevov/QLBM`, the qualified descriptor for the quantum part of this substrate class. |
